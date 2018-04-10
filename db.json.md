@@ -1,0 +1,13 @@
+```
+{                                    
+  "reports": [                       
+    {                                
+      "coordinates": {               
+        "latitude": "10.3232",       
+        "longitude": "44.3233"       
+      },                             
+      "timestamp": "1523367908188"   
+    }                                
+  ]                                  
+} 
+```
